@@ -1,0 +1,184 @@
+// !$*UTF8*$!
+{
+    archiveVersion = 1;
+    classes = {};
+    objectVersion = 56;
+    objects = {
+
+/* Begin PBXBuildFile section */
+        2A0000000000000000000001 /* ReplayApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000001; };
+        2A0000000000000000000002 /* ReplayTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000002; };
+        2A0000000000000000000003 /* ReplayModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000003; };
+        2A0000000000000000000004 /* ReplayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000004; };
+        2A0000000000000000000005 /* ClipPlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000005; };
+        2A0000000000000000000006 /* ClipLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000006; };
+        2A0000000000000000000007 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000007; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+        1A0000000000000000000001 /* ReplayApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReplayApp.swift; sourceTree = "<group>"; };
+        1A0000000000000000000002 /* ReplayTypes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReplayTypes.swift; sourceTree = "<group>"; };
+        1A0000000000000000000003 /* ReplayModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReplayModel.swift; sourceTree = "<group>"; };
+        1A0000000000000000000004 /* ReplayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReplayView.swift; sourceTree = "<group>"; };
+        1A0000000000000000000005 /* ClipPlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipPlayerView.swift; sourceTree = "<group>"; };
+        1A0000000000000000000006 /* ClipLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipLibrary.swift; sourceTree = "<group>"; };
+        1A0000000000000000000007 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+        1A0000000000000000000008 /* iOS-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "iOS-Info.plist"; sourceTree = "<group>"; };
+        1A000000000000000000000A /* macOS.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = macOS.entitlements; sourceTree = "<group>"; };
+        1A000000000000000000000D /* macOS-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "macOS-Info.plist"; sourceTree = "<group>"; };
+        1A000000000000000000000C /* Replay.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Replay.xcconfig; sourceTree = "<group>"; };
+        1A000000000000000000000B /* Replay.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Replay.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+        3A0000000000000000000001 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+        4A0000000000000000000001 = {
+            isa = PBXGroup;
+            children = (4A0000000000000000000002 /* Replay */, 4A0000000000000000000003 /* Products */,);
+            sourceTree = "<group>";
+        };
+        4A0000000000000000000002 /* Replay */ = {
+            isa = PBXGroup;
+            children = (
+                1A0000000000000000000001 /* ReplayApp.swift */,
+                1A0000000000000000000002 /* ReplayTypes.swift */,
+                1A0000000000000000000003 /* ReplayModel.swift */,
+                1A0000000000000000000004 /* ReplayView.swift */,
+                1A0000000000000000000005 /* ClipPlayerView.swift */,
+                1A0000000000000000000006 /* ClipLibrary.swift */,
+                1A0000000000000000000007 /* Assets.xcassets */,
+                1A0000000000000000000008 /* iOS-Info.plist */,
+                1A000000000000000000000A /* macOS.entitlements */,
+                1A000000000000000000000C /* Replay.xcconfig */,
+                1A000000000000000000000D /* macOS-Info.plist */,
+            );
+            path = Replay;
+            sourceTree = "<group>";
+        };
+        4A0000000000000000000003 /* Products */ = {
+            isa = PBXGroup;
+            children = (1A000000000000000000000B /* Replay.app */,);
+            name = Products;
+            sourceTree = "<group>";
+        };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+        5A0000000000000000000001 /* Replay */ = {
+            isa = PBXNativeTarget;
+            buildConfigurationList = 9A0000000000000000000002 /* Build configuration list for PBXNativeTarget "Replay" */;
+            buildPhases = (3A0000000000000000000002 /* Sources */, 3A0000000000000000000001 /* Frameworks */, 3A0000000000000000000003 /* Resources */,);
+            buildRules = ();
+            dependencies = ();
+            name = Replay;
+            productName = Replay;
+            productReference = 1A000000000000000000000B /* Replay.app */;
+            productType = "com.apple.product-type.application";
+        };
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+        6A0000000000000000000001 /* Project object */ = {
+            isa = PBXProject;
+            attributes = {
+                BuildIndependentTargetsInParallel = YES;
+                LastSwiftUpdateCheck = 2700;
+                LastUpgradeCheck = 2700;
+                TargetAttributes = {
+                    5A0000000000000000000001 = {CreatedOnToolsVersion = 27.2; };
+                };
+            };
+            buildConfigurationList = 9A0000000000000000000001 /* Build configuration list for PBXProject "Replay" */;
+            compatibilityVersion = "Xcode 14.0";
+            developmentRegion = "zh-Hans";
+            hasScannedForEncodings = 0;
+            knownRegions = ("zh-Hans", en, Base,);
+            mainGroup = 4A0000000000000000000001;
+            productRefGroup = 4A0000000000000000000003 /* Products */;
+            projectDirPath = "";
+            projectRoot = "";
+            targets = (5A0000000000000000000001 /* Replay */,);
+        };
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+        3A0000000000000000000003 /* Resources */ = {
+            isa = PBXResourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = (2A0000000000000000000007 /* Assets.xcassets in Resources */,);
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+        3A0000000000000000000002 /* Sources */ = {
+            isa = PBXSourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = (
+                2A0000000000000000000001 /* ReplayApp.swift in Sources */,
+                2A0000000000000000000002 /* ReplayTypes.swift in Sources */,
+                2A0000000000000000000003 /* ReplayModel.swift in Sources */,
+                2A0000000000000000000004 /* ReplayView.swift in Sources */,
+                2A0000000000000000000005 /* ClipPlayerView.swift in Sources */,
+                2A0000000000000000000006 /* ClipLibrary.swift in Sources */,
+            );
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+        8A0000000000000000000001 /* Debug */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                CLANG_ENABLE_MODULES = YES;
+                DEBUG_INFORMATION_FORMAT = dwarf;
+                ENABLE_TESTABILITY = YES;
+                ONLY_ACTIVE_ARCH = YES;
+                SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+                SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+            };
+            name = Debug;
+        };
+        8A0000000000000000000002 /* Release */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                CLANG_ENABLE_MODULES = YES;
+                DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+                SWIFT_COMPILATION_MODE = wholemodule;
+            };
+            name = Release;
+        };
+        8A0000000000000000000003 /* Debug */ = {
+            isa = XCBuildConfiguration;
+            baseConfigurationReference = 1A000000000000000000000C /* Replay.xcconfig */;
+            buildSettings = { ENABLE_PREVIEWS = YES; };
+            name = Debug;
+        };
+        8A0000000000000000000004 /* Release */ = {
+            isa = XCBuildConfiguration;
+            baseConfigurationReference = 1A000000000000000000000C /* Replay.xcconfig */;
+            buildSettings = {};
+            name = Release;
+        };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+        9A0000000000000000000001 = {
+            isa = XCConfigurationList;
+            buildConfigurations = (8A0000000000000000000001 /* Debug */, 8A0000000000000000000002 /* Release */,);
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+        9A0000000000000000000002 = {
+            isa = XCConfigurationList;
+            buildConfigurations = (8A0000000000000000000003 /* Debug */, 8A0000000000000000000004 /* Release */,);
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+/* End XCConfigurationList section */
+    };
+    rootObject = 6A0000000000000000000001 /* Project object */;
+}
